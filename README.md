@@ -1,4 +1,4 @@
-# Minimalistic Sketch 🎨
+# Minimalistic Sketch 
 
 A simple desktop paint application built with Java Swing. Draw, experiment with colors, and save your artwork through a straightforward interface.
 
