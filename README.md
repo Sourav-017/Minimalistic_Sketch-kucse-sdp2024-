@@ -1,8 +1,6 @@
 # Minimalistic Sketch 🎨
 
-A simple desktop paint application built with Java Swing and AWT. Draw, experiment with colors, and save your artwork through a straightforward interface.
-
-Developed for the **KUCSE Software Development Project, 2024**.
+A simple desktop paint application built with Java Swing. Draw, experiment with colors, and save your artwork through a straightforward interface.
 
 ## Features
 
@@ -110,14 +108,3 @@ Minimalistic_Sketch-kucse-sdp2024-/
 └── README.md
 ```
 
-## Built With
-
-- **Java**
-- **Swing and AWT** for the desktop interface and drawing
-- **Model–View–Controller organization** for separating application responsibilities
-
-## Contributors
-
-Thanks to everyone who contributed to Minimalistic Sketch.
-
-See the [contributors page](https://github.com/Sourav-017/Minimalistic_Sketch-kucse-sdp2024-/graphs/contributors) for the project team.
